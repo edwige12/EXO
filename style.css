@@ -1,0 +1,199 @@
+body{
+    background-color:azure;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+
+}
+header{
+    color:white;
+    height: 70px;
+    background-color:rgb(46, 87, 46);
+}
+nav{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+}
+nav h2{
+    font-size: 18px;
+    color: white;
+}
+nav ul{
+ display: flex;
+ list-style: none;
+  gap: 25px;
+}
+nav a{
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+}
+.hero{
+ background-image:url("background.jpeg");
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    height: 400px;
+    justify-content: center;
+}
+.hero-content{
+    color: white;
+}
+.hero-content h1{
+    font-size: 45px;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+.hero-content p{
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+.btn{
+    display: inline-block;
+    background-color: green;
+    color: white;
+    text-decoration: none;
+    padding:13px 12px;
+    font-weight: 12px;
+    border-radius: 10px;
+}
+.competences, .devis{
+    width: 700px;
+    margin:30px auto;
+    background-color: white;
+    color :black;
+    text-align : left ;
+     border-radius: 5px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    padding: 5px; 
+    font-weight: bold;
+    
+}
+.competences h2, .devis h2{
+    margin-bottom: 10px;
+    background-color: white;
+    padding: 10px 15px;
+   
+    font-weight: bold; 
+    font-size: 20px;
+    
+}
+.skill{
+  
+     display: flex;
+      gap: 10px;
+    flex-wrap: wrap;
+}
+.skill span{
+    background-color:rgb(183, 219, 183);
+    color:green;
+    padding: 10px 15px;
+    border-radius: 20px;
+    font-weight: bold; 
+    font-size: 14px;
+     
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    
+}
+label{
+     margin-bottom: 10px;
+     font-weight: bold;
+     background-color: white;
+     width: 600px;
+    margin-left: 30px;
+    display: block;
+    border: 10px;
+    margin-top: -0,5px;
+    color: rgb(37, 110, 37);
+    
+}
+input, select, textarea{
+    padding: 6px;
+   width:   640px;
+    margin-left: 30px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    font-size: 15px;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2px;
+    border: 1px solid rgb(34, 107, 34);
+    
+}
+textarea{
+    height: 100px;
+    resize: vertical;
+}
+form button{
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    width: 640px;
+    margin-left: 30px;
+
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
+    
+}
+footer{
+    background-color: green;
+    color: white;
+    padding: 8px;
+    text-align: center;
+}
+@media (max-width : 700px){
+    header{
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    nav{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    nav a{
+        margin-left: 0;
+    }
+    #accueil{
+        min-width: 450px;
+        height: auto;
+        padding: 80px 20px;
+    }
+    #accueil h1{
+        font-size: 32px;
+    }
+    #accueil p{
+        font-size: 15px;
+    }
+    form{
+        width: 100%;
+        max-width: 550px;
+        margin: auto;
+    }
+    .hero{
+
+    }
+    form input, form select, form textarea{
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport"content="width=device-width,initial-scale=1.0">
+        <title>Mon Portfolio</title>
+        <link rel="stylesheet" href="style.css">
+    </head> 
+    <body>
+        <header>
+            <nav>
+                <h2>Mon Portfolio</h2>
+                <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#competences">Mes competences</a></li>
+                <li><a href="#devis">Demander un devis</a></li>
+                </ul>
+            </nav>
+        </header>
+        <section id="accueil" class="hero" >
+            <div class="hero-content">
+                <h1>Developpement Web & <br>
+                    Services Numeriques
+                </h1>
+                <p>Creation de sites web modernes, rapides et adaptés à vos besoins.</p>
+                <a href="#devis" class="btn">Demander un devis</a>
+            </div>
+        </section>
+        <section class="competences" >
+                <h2>Mes competences</h2>
+                <div class="skill">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                    <span>Design Responsive</span>
+                    <span>Gestion de base de données</span>
+                </div>
+        </section>
+        <section  class="devis">
+                <h2>Demander un devis</h2>
+                    <form>
+                    <label for="nom">Nom complet</label>
+                    <input type="text" id="nom" ><br>
+                    <label for="email">Adresse Email</label>
+                    <input type="email" id="email" ><br>
+                    <label for="projet">Type de projet</label>
+                    <select>
+                        <option>Choisisser un service</option>
+                        <option >Developper un site web</option>
+                        <option>Gerer un base de donné</option>
+                    </select><br>
+                    <label for="budget">Budget estimé</label>
+                    <input type="number" id="budget"><br>
+                    <label for="description">Description du projet</label>
+                    <textarea id="description"></textarea><br>
+                    <button type="submit">Envoyer la demande</button>
+                    </form>
+        </section>
+        <footer> ♠ 2026 Tous droits réservés.</footer>
+        <script>
+            const formulaire=document.querySelector("form");
+            formulaire.addEventListener("submit",function(envent){
+                event.preventDefault();
+                const nom= document.querySelector("#nom").value;
+                const email= document.querySelector("email").value;
+                const projet= Document.querySelector("#projet").value;
+                if(nom==="" && email==="" && projet==""){
+                    alert("veuillez remplir tous les champs");
+                }
+                else{
+                    alert("merci" + nom + "! votre demande a bien été envoyée");
+                }
+                formulaire.reset();
+            })
+        </script>
+    </body>
+
+</html>
